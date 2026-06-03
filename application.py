@@ -43,7 +43,7 @@ class Application:
 
         self.speakers = VoicevoxAPI.get_speakers()
         if self.speakers is None:
-            message = "VOICEVOX を起動してから使ってね"
+            message = "AivisSpeech を起動してから使ってね"
             print(message)
             messagebox.showerror(f"{APP_NAME}", message)
             sys.exit()
