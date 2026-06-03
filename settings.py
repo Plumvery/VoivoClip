@@ -22,7 +22,7 @@ class Settings:
         self._init_member()
 
     def _init_member(self):
-        self._speaker_id = 3
+        self._speaker_id = 888753760
         self._speed_scale = 1.2
         self._pitch_scale = 0.0
         self._voicevox_server = VoicevoxAPI.DEFALUT_SERVER

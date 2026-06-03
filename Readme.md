@@ -6,6 +6,20 @@
 
 Copyright (c) 2023-2026 led-mirage
 
+> ## 🗣️ AivisSpeech 対応フォーク
+>
+> この fork は、読み上げエンジンを **AivisSpeech**（VOICEVOX 互換 API・Style-Bert-VITS2 系で自然な日本語）に向けた版です。
+> AivisSpeech は VOICEVOX と同一の HTTP API を実装しているため、**既定の接続先を AivisSpeech に変えるだけ**で動作します。
+> 本体の仕組み・ライセンスはオリジナル（led-mirage 版）のまま。以下のドキュメント中の「VOICEVOX」は基本「AivisSpeech」に読み替えてください。
+>
+> **既定値の違い（このフォークで変更済み）**
+> - `voicevox_server`: `http://127.0.0.1:10101`（AivisSpeech のポート。VOICEVOX は 50021）
+> - `voicevox_install_path`: `%LOCALAPPDATA%/Programs/AivisSpeech/AivisSpeech.exe`
+> - `speaker_id`: AivisSpeech のスタイルID（既定 `888753760`）。声はアプリのドロップダウンで選択・保存できます。
+>
+> **使い方**: AivisSpeech を起動した状態で `python application.py`（または EXE）を実行するだけ。
+> VOICEVOX に戻したい場合は `settings.json` の `voicevox_server` を `http://127.0.0.1:50021`、`voicevox_install_path` を VOICEVOX.exe のパスに戻してください（VOICEVOX と AivisSpeech はポートが別なので両方インストールしていても共存できます）。
+
 ## 概要
 
 クリップボードに貼り付けられたテキストを VOICEVOX で読み上げるアプリです。

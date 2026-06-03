@@ -204,7 +204,7 @@ class MainWindow:
             elif signal == "monitoring thread terminated":
                 self.on_monitoring_thread_terminated()
             elif signal == "voicevox api error":
-                message = "VOICEVOX と通信できませんでした"
+                message = "AivisSpeech と通信できませんでした"
                 messagebox.showerror(f"{APP_NAME}", message)
             elif signal == "unexpected error":
                 message = "予期しない例外が発生しました"

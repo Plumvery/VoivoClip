@@ -12,7 +12,7 @@ import requests
 from voicevox_speaker import VoicevoxSpeaker
 
 class VoicevoxAPI:
-    DEFALUT_SERVER = "http://127.0.0.1:50021"
+    DEFALUT_SERVER = "http://127.0.0.1:10101"
     server = DEFALUT_SERVER
 
     # バージョンを取得する
@@ -54,6 +54,6 @@ class VoicevoxAPI:
     @staticmethod
     def synthesis(query_json, speaker_id):
         post_params = {"speaker": speaker_id}
-        response = requests.post(f"{VoicevoxAPI.server}/synthesis", params=post_params, data=json.dumps(query_json))
+        response = requests.post(f"{VoicevoxAPI.server}/synthesis", params=post_params, json=query_json)
         response.raise_for_status()
         return response.content

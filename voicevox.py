@@ -13,7 +13,7 @@ import time
 from voicevox_api import VoicevoxAPI
 
 class Voicevox:
-    DEFAULT_INSTALL_PATH = "%LOCALAPPDATA%/Programs/VOICEVOX/VOICEVOX.exe"
+    DEFAULT_INSTALL_PATH = "%LOCALAPPDATA%/Programs/AivisSpeech/AivisSpeech.exe"
 
     @staticmethod
     def run_voicevox(voicevox_path=DEFAULT_INSTALL_PATH):
